@@ -21,7 +21,7 @@ The Q3 on-time delivery drop is **real, sustained, and strictly localized to Ant
 
 ```text
 .
-├── Kirim_Cepat_OnTime_Analysis_BigQuery.ipynb   # Main Colab notebook (BigQuery + Python)
+├── Kirim_Cepat_OnTime_Analysis.ipynb   # Main Colab notebook (BigQuery + Python)
 ├── decision_brief.md                            # One-page executive decision brief
 ├── sql/
 │   └── 01_delivery_events_clean.sql             # Reproducible BigQuery cleaning & feature SQL
@@ -34,7 +34,7 @@ The Q3 on-time delivery drop is **real, sustained, and strictly localized to Ant
 
 ## How to Run (Google Colab + BigQuery Sandbox)
 
-1. **Open the notebook:** Upload `Kirim_Cepat_OnTime_Analysis_BigQuery.ipynb` to [Google Colab](https://colab.research.google.com/).
+1. **Open the notebook:** Upload `Kirim_Cepat_OnTime_Analysis.ipynb` to [Google Colab](https://colab.research.google.com/).
 2. **Upload the dataset:** Click the **Files** icon on the left sidebar of Colab and upload `kirim_cepat_delivery_events.csv` to the session root (`/content/`).
 3. **Configure BigQuery Project ID:** In the first code cell, verify `PROJECT_ID` matches your Google Cloud BigQuery Sandbox project ID (location: `asia-southeast2`).
 4. **Run end-to-end:** Click **Runtime $\rightarrow$ Restart session and run all**, and complete the Google authentication pop-up when prompted.
