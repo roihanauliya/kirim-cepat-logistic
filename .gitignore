@@ -1,0 +1,4 @@
+*.csv *.zip *.xlsx *.parquet
+pycache/ *.py[cod] *$py.class .ipynb_checkpoints/ .venv/ venv/ env/
+.env .json !.ipynb
+.DS_Store Thumbs.db .vscode/ .idea/
